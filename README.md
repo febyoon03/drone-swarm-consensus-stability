@@ -1,4 +1,3 @@
-```markdown
 # Drone Swarm Consensus Stability Analysis
 
 Monte Carlo simulation of consensus stability in a drone swarm.
@@ -83,4 +82,3 @@ Open either notebook, run top to bottom. No external data or API keys needed.
 ## Credits
 
 Built independently.
-```
